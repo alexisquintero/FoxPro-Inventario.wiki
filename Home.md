@@ -1,9 +1,9 @@
-1. Base de datos
+####1. Base de datos
  * - [x] Tablas
  * - [x] Relaciones
 
-2.Capa datos
-  2.1 Clases
+####2. Capa datos
+  #####2.1 Clases
   - [ ] Cliente
   - [ ] Empleado
   - [ ] Venta
