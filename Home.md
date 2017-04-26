@@ -4,11 +4,11 @@
 
 #### 2. Capa datos
   ##### 2.1 Clases
-  - [ ] Cliente
-  - [ ] Empleado
-  - [ ] Venta
-  - [ ] Producto
-  - [ ] Venta-Producto
-  - [ ] Proveedor
-  - [ ] Producto-Proveedor
-  - [ ] Contacto
+   - [ ] Cliente
+   - [ ] Empleado
+   - [ ] Venta
+   - [ ] Producto
+   - [ ] Venta-Producto
+   - [ ] Proveedor
+   - [ ] Producto-Proveedor
+   - [ ] Contacto
