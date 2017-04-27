@@ -18,18 +18,42 @@
    - [x] Contacto
 
 3. Capa datos
-   - [ ] Cliente
-     - [X] getOne(id)
-     - [X] getAll()
-     - [X] modify(entity)
-     - [ ] delete(id)
+   - [X] Cliente
    - [ ] Empleado
+     - [ ] getOne(id)
+     - [ ] getAll()
+     - [ ] modify(entity)
+     - [ ] delete(id)
    - [ ] Venta
+     - [ ] getOne(id)
+     - [ ] getAll()
+     - [ ] modify(entity)
+     - [ ] delete(id)
    - [ ] Producto
+     - [ ] getOne(id)
+     - [ ] getAll()
+     - [ ] modify(entity)
+     - [ ] delete(id)
    - [ ] Venta-Producto
+     - [ ] getOne(id)
+     - [ ] getAll()
+     - [ ] modify(entity)
+     - [ ] delete(id)
    - [ ] Proveedor
+     - [ ] getOne(id)
+     - [ ] getAll()
+     - [ ] modify(entity)
+     - [ ] delete(id)
    - [ ] Producto-Proveedor
+     - [ ] getOne(id)
+     - [ ] getAll()
+     - [ ] modify(entity)
+     - [ ] delete(id)
    - [ ] Contacto
+     - [ ] getOne(id)
+     - [ ] getAll()
+     - [ ] modify(entity)
+     - [ ] delete(id)
 
 4. Capa negocio
    - [ ] ControladorInventario
