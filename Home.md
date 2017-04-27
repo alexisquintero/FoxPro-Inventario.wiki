@@ -8,7 +8,7 @@
   - [x] Relaciones
 
 #### 2. Capa datos
-      ##### 1. Clases
+##### 1. Clases
    - [ ] Cliente
    - [ ] Empleado
    - [ ] Venta
