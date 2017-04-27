@@ -1,5 +1,5 @@
 ![Modelo de datos](blob/master/Documentación/Inventario%20-%20Diagrama%20de%20clases.pdf)
-[asd](Documentación/Inventario%20-%20Diagrama%20de%20datos.pdf)
+[asd](FoxPro-Inventario/Documentación/Inventario - Diagrama de datos.pdf)
 
 #### 1. Base de datos
  * - [x] Tablas
