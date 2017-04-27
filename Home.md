@@ -17,7 +17,7 @@
    - [x] Producto-Proveedor
    - [x] Contacto
 
-3. Capa datos      (_Faltan todos los RETURN_)
+3. Capa datos
    - [X] Cliente ➡️ _Testeado, crear RETURN_
    - [X] Empleado ➡️ _Testeado, crear RETURN_
    - [ ] Venta ➡️ _Sin Testear_
