@@ -7,6 +7,8 @@
    - [x] Relaciones
 
 2. Capa Entidades
+   - [ ] Persona
+   - [ ] Linea
    - [ ] Cliente
    - [ ] Empleado
    - [ ] Venta
@@ -27,6 +29,7 @@
    - [ ] Contacto
 
 4. Capa negocio
+   - [ ] ControladorInventario
    - [ ] Cliente
    - [ ] Empleado
    - [ ] Venta
