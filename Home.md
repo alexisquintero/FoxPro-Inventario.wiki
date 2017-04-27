@@ -20,7 +20,7 @@
 3. Capa datos
    - [X] Cliente ➡️ _Testeado, crear RETURN_
    - [X] Empleado ➡️ _Testeado, crear RETURN_
-   - [X] Venta ➡️ _Sin Testear_ ; crear RETURN
+   - [X] Venta ➡️ _**Sin Testear**_ ; crear RETURN
    - [X] Producto ➡️ _Testeado, crear RETURN_
    - [ ] Venta-Producto
      - [ ] new(entity)
