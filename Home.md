@@ -8,7 +8,7 @@
  * - [x] Relaciones
 
 #### 2. Capa datos
-  ##### 2.1 Clases
+  ##### 2.1. Clases
    - [ ] Cliente
    - [ ] Empleado
    - [ ] Venta
@@ -17,3 +17,37 @@
    - [ ] Proveedor
    - [ ] Producto-Proveedor
    - [ ] Contacto
+
+#### 3. Capa Entidades
+  ##### 3.1. Clases
+   - [ ] Cliente
+   - [ ] Empleado
+   - [ ] Venta
+   - [ ] Producto
+   - [ ] Venta-Producto
+   - [ ] Proveedor
+   - [ ] Producto-Proveedor
+   - [ ] Contacto
+
+#### 4. Capa negocio
+  ##### 4.1. Clases
+   - [ ] Cliente
+   - [ ] Empleado
+   - [ ] Venta
+   - [ ] Producto
+   - [ ] Venta-Producto
+   - [ ] Proveedor
+   - [ ] Producto-Proveedor
+   - [ ] Contacto
+
+#### 5. Capa presentación
+  ##### 5.1 Clases
+   - [ ] Cliente
+   - [ ] Empleado
+   - [ ] Venta
+   - [ ] Producto
+   - [ ] Venta-Producto
+   - [ ] Proveedor
+   - [ ] Producto-Proveedor
+   - [ ] Contacto
+
