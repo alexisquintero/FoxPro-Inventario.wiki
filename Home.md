@@ -7,15 +7,15 @@
    - [x] Relaciones
 
 2. Capa Entidades
-   - [ ] Persona
-   - [ ] Cliente
-   - [ ] Empleado
-   - [ ] Venta
-   - [ ] Producto
-   - [ ] Linea
-   - [ ] Proveedor
-   - [ ] Producto-Proveedor
-   - [ ] Contacto
+   - [x] Persona
+   - [x] Cliente
+   - [x] Empleado
+   - [x] Venta
+   - [x] Producto
+   - [x] Linea
+   - [x] Proveedor
+   - [x] Producto-Proveedor
+   - [x] Contacto
 
 3. Capa datos
    - [ ] Cliente
