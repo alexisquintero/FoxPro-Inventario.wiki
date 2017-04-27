@@ -3,8 +3,8 @@
 [Diagrama de clases](https://github.com/alexisquintero/FoxPro-Inventario/blob/master/Documentaci%C3%B3n/Inventario%20-%20Diagrama%20de%20clases.pdf)
 
 1. Base de datos  
-  - [x] Tablas
-  - [x] Relaciones
+- [x] Tablas
+- [x] Relaciones
 
 2. Capa datos  
  2.1. Clases  
