@@ -20,36 +20,43 @@
 3. Capa datos
    - [X] Cliente
    - [ ] Empleado
+     - [ ] new(entity)
      - [ ] getOne(id)
      - [ ] getAll()
      - [ ] modify(entity)
      - [ ] delete(id)
    - [ ] Venta
+     - [ ] new(entity)
      - [ ] getOne(id)
      - [ ] getAll()
      - [ ] modify(entity)
      - [ ] delete(id)
    - [ ] Producto
+     - [ ] new(entity)
      - [ ] getOne(id)
      - [ ] getAll()
      - [ ] modify(entity)
      - [ ] delete(id)
    - [ ] Venta-Producto
+     - [ ] new(entity)
      - [ ] getOne(id)
      - [ ] getAll()
      - [ ] modify(entity)
      - [ ] delete(id)
    - [ ] Proveedor
+     - [ ] new(entity)
      - [ ] getOne(id)
      - [ ] getAll()
      - [ ] modify(entity)
      - [ ] delete(id)
    - [ ] Producto-Proveedor
+     - [ ] new(entity)
      - [ ] getOne(id)
      - [ ] getAll()
      - [ ] modify(entity)
      - [ ] delete(id)
    - [ ] Contacto
+     - [ ] new(entity)
      - [ ] getOne(id)
      - [ ] getAll()
      - [ ] modify(entity)
