@@ -1,8 +1,7 @@
 ![Modelo de datos](blob/master/Documentación/Inventario%20-%20Diagrama%20de%20clases.pdf)
+[asd](FoxPro-Inventario/Documentación/Inventario - Diagrama de clases.pdf)
 
-https://github.com/alexisquintero/FoxPro-Inventario/blob/master/Documentaci%C3%B3n/Inventario%20-%20Diagrama%20de%20clases.pdf
-
-https://github.com/alexisquintero/FoxPro-Inventario/Documentaci%C3%B3n/Inventario%20-%20Diagrama%20de%20clases.pdf
+FoxPro-Inventario/Documentación/Inventario - Diagrama de clases.pdf
 
 #### 1. Base de datos
  * - [x] Tablas
