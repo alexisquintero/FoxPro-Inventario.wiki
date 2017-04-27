@@ -20,12 +20,7 @@
 3. Capa datos
    - [X] Cliente ➡️ _Testeado, crear RETURN_
    - [X] Empleado ➡️ _Testeado, crear RETURN_
-   - [ ] Venta ➡️ _Sin Testear_
-     - [ ] new(entity)
-     - [ ] getOne(id)
-     - [ ] getAll()
-     - [ ] modify(entity)
-     - [ ] delete(id)
+   - [X] Venta ➡️ _Sin Testear_ ; crear RETURN
    - [ ] Producto
      - [ ] new(entity)
      - [ ] getOne(id)
