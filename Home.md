@@ -18,9 +18,9 @@
    - [x] Contacto
 
 3. Capa datos      (_Faltan todos los RETURN_)
-   - [X] Cliente
-   - [X] Empleado
-   - [ ] Venta
+   - [X] Cliente ➡️ _Testeado, crear RETURN_
+   - [X] Empleado ➡️ _Testeado, crear RETURN_
+   - [ ] Venta ➡️ _Sin Testear_
      - [ ] new(entity)
      - [ ] getOne(id)
      - [ ] getAll()
