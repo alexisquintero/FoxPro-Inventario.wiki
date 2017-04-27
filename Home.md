@@ -13,6 +13,7 @@
    - [ ] Venta
    - [ ] Producto
    - [ ] Linea
+   - [ ] Venta-Producto
    - [ ] Proveedor
    - [ ] Producto-Proveedor
    - [ ] Contacto
