@@ -1,4 +1,7 @@
 [Modelo de datos](Documentación/Inventario - Diagrama de datos.pdf)
+[asd](Documentación/Inventario - Diagrama de datos.pdf)
+![asd](Documentación/Inventario - Diagrama de datos.pdf)
+
 
 #### 1. Base de datos
  * - [x] Tablas
