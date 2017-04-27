@@ -20,8 +20,8 @@
 3. Capa datos
    - [ ] Cliente
      - [X] getOne(id)
-     - [ ] getAll()
-     - [ ] modify(entity)
+     - [X] getAll()
+     - [X] modify(entity)
      - [ ] delete(id)
    - [ ] Empleado
    - [ ] Venta
