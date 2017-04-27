@@ -4,8 +4,8 @@
 
 
 #### 1. Base de datos
- * - [x] Tablas
- * - [x] Relaciones
+  - [x] Tablas
+  - [x] Relaciones
 
 #### 2. Capa datos
   ##### 2.1. Clases
