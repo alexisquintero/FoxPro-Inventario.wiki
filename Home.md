@@ -8,11 +8,11 @@
 
 2. Capa Entidades
    - [ ] Persona
-   - [ ] Linea
    - [ ] Cliente
    - [ ] Empleado
    - [ ] Venta
    - [ ] Producto
+   - [ ] Linea
    - [ ] Venta-Producto
    - [ ] Proveedor
    - [ ] Producto-Proveedor
