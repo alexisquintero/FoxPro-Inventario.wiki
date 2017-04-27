@@ -6,7 +6,7 @@
    - [x] Tablas
    - [x] Relaciones
 
-2. Capa datos
+2. Capa Entidades
    - [ ] Cliente
    - [ ] Empleado
    - [ ] Venta
@@ -16,7 +16,7 @@
    - [ ] Producto-Proveedor
    - [ ] Contacto
 
-3. Capa Entidades
+3. Capa datos
    - [ ] Cliente
    - [ ] Empleado
    - [ ] Venta
