@@ -23,12 +23,7 @@
    - [X] Venta ➡️ _**Sin Testear**_ ; crear RETURN
    - [X] Producto ➡️ _Testeado, crear RETURN_
    - [X] Venta-Producto ➡️ _**Sin Testear**_ ; crear RETURN
-   - [ ] Proveedor
-     - [ ] new(entity)
-     - [ ] getOne(id)
-     - [ ] getAll()
-     - [ ] modify(entity)
-     - [ ] delete(id)
+   - [X] Proveedor ➡️ _**Sin Testear**_ ; crear RETURN
    - [ ] Producto-Proveedor
      - [ ] new(entity)
      - [ ] getOne(id)
