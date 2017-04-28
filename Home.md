@@ -30,12 +30,7 @@
      - [ ] getAll()
      - [ ] modify(entity)
      - [ ] delete(id)
-   - [ ] Contacto
-     - [ ] new(entity)
-     - [ ] getOne(id)
-     - [ ] getAll()
-     - [ ] modify(entity)
-     - [ ] delete(id)
+   - [X] Contacto ➡️ _**Sin Testear**_ ; crear RETURN
 
 4. Capa negocio
    - [ ] ControladorInventario
