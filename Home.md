@@ -18,14 +18,14 @@
    - [x] Contacto
 
 3. Capa datos
-   - [X] Cliente ➡️ _Testeado, crear RETURN_
-   - [X] Empleado ➡️ _Testeado, crear RETURN_
+   - [X] Cliente
+   - [X] Empleado
    - [X] Venta ➡️ _**Sin Testear**_ ; crear RETURN
    - [X] Producto ➡️ _Testeado, crear RETURN_
    - [X] Venta-Producto ➡️ _**Sin Testear**_ ; crear RETURN
    - [X] Proveedor ➡️ _**Sin Testear**_ ; crear RETURN
    - [X] Producto-Proveedor ➡️ _**Sin Testear**_ ; crear RETURN
-   - [X] Contacto ➡️ _**Sin Testear**_ ; crear RETURN
+   - [X] Contacto ➡️ _**Sin Testear**_ 
 
 4. Capa negocio
    - [X] ControladorInventario
