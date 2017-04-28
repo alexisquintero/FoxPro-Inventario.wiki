@@ -32,7 +32,7 @@
    - [X] Cliente
    - [X] Empleado
    - [X] Venta
-   - [ ] Producto
+   - [X] Producto
    - [ ] Venta-Producto
    - [ ] Proveedor
    - [ ] Producto-Proveedor
