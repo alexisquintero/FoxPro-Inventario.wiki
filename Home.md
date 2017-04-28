@@ -24,12 +24,7 @@
    - [X] Producto ➡️ _Testeado, crear RETURN_
    - [X] Venta-Producto ➡️ _**Sin Testear**_ ; crear RETURN
    - [X] Proveedor ➡️ _**Sin Testear**_ ; crear RETURN
-   - [ ] Producto-Proveedor
-     - [ ] new(entity)
-     - [ ] getOne(id)
-     - [ ] getAll()
-     - [ ] modify(entity)
-     - [ ] delete(id)
+   - [X] Producto-Proveedor ➡️ _**Sin Testear**_ ; crear RETURN
    - [X] Contacto ➡️ _**Sin Testear**_ ; crear RETURN
 
 4. Capa negocio
