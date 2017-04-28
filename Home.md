@@ -36,7 +36,7 @@
    - [X] Venta-Producto
    - [X] Proveedor
    - [ ] Producto-Proveedor
-   - [ ] Contacto
+   - [X] Contacto
 
 5. Capa presentación
    - [ ] Cliente
