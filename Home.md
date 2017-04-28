@@ -17,14 +17,14 @@
    - [x] Producto-Proveedor
    - [x] Contacto
 
-3. Capa datos
+3. Capa datos (**Controlar RETURN con propiedades que son entidades**)
    - [X] Cliente
    - [X] Empleado
-   - [X] Venta ➡️ _**Sin Testear**_ ; crear RETURN
-   - [X] Producto ➡️ _Testeado, crear RETURN_
-   - [X] Venta-Producto ➡️ _**Sin Testear**_ ; crear RETURN
-   - [X] Proveedor ➡️ _**Sin Testear**_ ; crear RETURN
-   - [X] Producto-Proveedor ➡️ _**Sin Testear**_ ; crear RETURN
+   - [X] Venta ➡️ _**Sin Testear**_ 
+   - [X] Producto
+   - [X] Venta-Producto ➡️ _**Sin Testear**_ 
+   - [X] Proveedor ➡️ _**Sin Testear**_ 
+   - [X] Producto-Proveedor ➡️ _**Sin Testear**_ 
    - [X] Contacto ➡️ _**Sin Testear**_ 
 
 4. Capa negocio
