@@ -30,7 +30,7 @@
 4. Capa negocio
    - [X] ControladorInventario
    - [X] Cliente
-   - [ ] Empleado
+   - [X] Empleado
    - [ ] Venta
    - [ ] Producto
    - [ ] Venta-Producto
