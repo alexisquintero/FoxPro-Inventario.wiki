@@ -31,7 +31,7 @@
    - [X] ControladorInventario
    - [X] Cliente
    - [X] Empleado
-   - [ ] Venta
+   - [X] Venta
    - [ ] Producto
    - [ ] Venta-Producto
    - [ ] Proveedor
