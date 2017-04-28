@@ -48,3 +48,8 @@
    - [ ] Producto-Proveedor
    - [ ] Contacto
 
+6. Reportes
+   - [ ] Inventario
+   - [ ] Ventas
+   - [ ] Empleados
+   - [ ] Clientes
