@@ -33,7 +33,7 @@
    - [X] Empleado
    - [X] Venta
    - [X] Producto
-   - [ ] Venta-Producto
+   - [X] Venta-Producto
    - [ ] Proveedor
    - [ ] Producto-Proveedor
    - [ ] Contacto
