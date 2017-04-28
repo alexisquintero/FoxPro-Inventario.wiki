@@ -28,8 +28,8 @@
    - [X] Contacto ➡️ _**Sin Testear**_ ; crear RETURN
 
 4. Capa negocio
-   - [ ] ControladorInventario
-   - [ ] Cliente
+   - [X] ControladorInventario
+   - [X] Cliente
    - [ ] Empleado
    - [ ] Venta
    - [ ] Producto
