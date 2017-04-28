@@ -34,7 +34,7 @@
    - [X] Venta
    - [X] Producto
    - [X] Venta-Producto
-   - [ ] Proveedor
+   - [X] Proveedor
    - [ ] Producto-Proveedor
    - [ ] Contacto
 
