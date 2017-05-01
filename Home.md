@@ -47,6 +47,8 @@
    - [ ] Proveedor
    - [ ] Producto-Proveedor
    - [ ] Contacto
+   - [ ] Menu
+   - [ ] Login
 
 6. Reportes
    - [ ] Inventario
