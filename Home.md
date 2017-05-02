@@ -40,9 +40,7 @@
 
 5. Capa presentación
    - [X] Cliente
-   - [ ] Empleado
-      - [X] ABM
-      - [ ] Grilla
+   - [X] Empleado
    - [ ] Venta
       - [ ] ABM
       - [ ] Grilla
