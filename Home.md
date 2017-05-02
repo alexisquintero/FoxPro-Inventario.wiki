@@ -39,9 +39,7 @@
    - [X] Contacto
 
 5. Capa presentación
-   - [ ] Cliente
-      - [X] ABM
-      - [ ] Grilla
+   - [X] Cliente
    - [ ] Empleado
       - [X] ABM
       - [ ] Grilla
