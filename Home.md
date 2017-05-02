@@ -44,9 +44,7 @@
    - [ ] Venta
       - [ ] ABM
       - [ ] Grilla
-   - [ ] Producto
-      - [X] ABM
-      - [ ] Grilla
+   - [X] Producto
    - [ ] Proveedor
       - [X] ABM
       - [ ] Grilla
