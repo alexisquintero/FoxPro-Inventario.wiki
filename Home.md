@@ -17,7 +17,7 @@
    - [x] Producto-Proveedor
    - [x] Contacto
 
-3. Capa datos (**Controlar RETURN con propiedades que son entidades**)
+3. Capa datos
    - [X] Cliente
    - [X] Empleado
    - [X] Venta ➡️ _**Sin Testear**_ 
