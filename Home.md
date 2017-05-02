@@ -40,13 +40,23 @@
 
 5. Capa presentación
    - [ ] Cliente
+      - [ ] ABM
+      - [ ] Grilla
    - [ ] Empleado
+      - [ ] ABM
+      - [ ] Grilla
    - [ ] Venta
+      - [ ] ABM
+      - [ ] Grilla
    - [ ] Producto
-   - [ ] Venta-Producto
+      - [X] ABM
+      - [ ] Grilla
    - [ ] Proveedor
-   - [ ] Producto-Proveedor
+      - [ ] ABM
+      - [ ] Grilla
    - [ ] Contacto
+      - [ ] ABM
+      - [ ] Grilla
    - [ ] Menu
    - [ ] Login
 
