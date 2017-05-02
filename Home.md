@@ -57,6 +57,9 @@
    - [ ] Contacto
       - [ ] ABM
       - [ ] Grilla
+   - [ ] Producto-Proveedor
+      - [ ] ABM
+      - [ ] Grilla
    - [ ] Menu
    - [ ] Login
 
