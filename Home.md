@@ -50,7 +50,7 @@
    - [ ] Producto-Proveedor
       - [ ] ABM
       - [ ] Grilla
-   - [ ] Menu
+   - [X] Menu
    - [ ] Login
 
 6. Reportes
