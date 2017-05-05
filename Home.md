@@ -51,7 +51,7 @@
       - [ ] ABM
       - [ ] Grilla
    - [X] Menu
-   - [ ] Login
+   - [X] Login
 
 6. Reportes
    - [ ] Inventario
