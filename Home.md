@@ -46,6 +46,8 @@
       - [ ] Grilla
    - [X] Producto
    - [X] Proveedor
+        - [ ] Producto
+        - [ ] Contacto
    - [X] Contacto
    - [ ] Producto-Proveedor
       - [ ] ABM
