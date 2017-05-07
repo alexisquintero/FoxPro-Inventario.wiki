@@ -23,9 +23,9 @@
    - [X] Venta ➡️ _**Sin Testear**_ 
    - [X] Producto
    - [X] Venta-Producto ➡️ _**Sin Testear**_ 
-   - [X] Proveedor ➡️ _**Sin Testear**_ 
+   - [X] Proveedor
    - [X] Producto-Proveedor ➡️ _**Sin Testear**_ 
-   - [X] Contacto ➡️ _**Sin Testear**_ 
+   - [X] Contacto
 
 4. Capa negocio
    - [X] ControladorInventario
@@ -47,7 +47,7 @@
    - [X] Producto
    - [X] Proveedor
         - [ ] Producto
-        - [ ] Contacto
+        - [X] Contacto
    - [X] Contacto
    - [ ] Producto-Proveedor
       - [ ] ABM
