@@ -24,7 +24,7 @@
    - [X] Producto
    - [X] Venta-Producto ➡️ _**Sin Testear**_ 
    - [X] Proveedor
-   - [X] Producto-Proveedor ➡️ _**Sin Testear**_ 
+   - [X] Producto-Proveedor
    - [X] Contacto
 
 4. Capa negocio
