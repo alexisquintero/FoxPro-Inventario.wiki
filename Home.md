@@ -49,9 +49,6 @@
         - [ ] Producto
         - [X] Contacto
    - [X] Contacto
-   - [ ] Producto-Proveedor
-      - [ ] ABM
-      - [ ] Grilla
    - [X] Menu
    - [X] Login
 
