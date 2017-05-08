@@ -46,8 +46,6 @@
       - [ ] Grilla
    - [X] Producto
    - [X] Proveedor
-        - [ ] Producto
-        - [X] Contacto
    - [X] Contacto
    - [X] Menu
    - [X] Login
