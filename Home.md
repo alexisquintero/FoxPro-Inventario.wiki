@@ -42,13 +42,14 @@
    - [X] Cliente
    - [X] Empleado
    - [ ] Venta
-      - [ ] ABM
+      - [X] ABM
       - [ ] Grilla
    - [X] Producto
    - [X] Proveedor
    - [X] Contacto
    - [X] Menu
    - [X] Login
+   - [X] Cambiar contraseña
 
 6. Reportes
    - [ ] Inventario
