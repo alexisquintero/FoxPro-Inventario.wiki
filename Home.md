@@ -20,9 +20,9 @@
 3. Capa datos
    - [X] Cliente
    - [X] Empleado
-   - [X] Venta ➡️ _**Sin Testear**_ 
+   - [X] Venta
    - [X] Producto
-   - [X] Venta-Producto ➡️ _**Sin Testear**_ 
+   - [X] Venta-Producto
    - [X] Proveedor
    - [X] Producto-Proveedor
    - [X] Contacto
@@ -42,9 +42,9 @@
    - [X] Cliente
    - [X] Empleado
    - [ ] Venta
-      - [X] ABM ➡️ _**Sin Testear**_ 
+      - [X] ABM
       - [ ] Grilla
-   - [X] Producto ➡️ _**Sin Testear**_ 
+   - [X] Producto 
    - [X] Proveedor ➡️ _**Sin Testear**_ 
    - [X] Contacto
    - [X] Menu
