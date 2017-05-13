@@ -41,15 +41,13 @@
 5. Capa presentación
    - [X] Cliente
    - [X] Empleado
-   - [ ] Venta
-      - [X] ABM
-      - [ ] Grilla
+   - [X] Venta
    - [X] Producto 
-   - [X] Proveedor ➡️ _**Sin Testear**_ 
+   - [X] Proveedor
    - [X] Contacto
    - [X] Menu
    - [X] Login
-   - [ ] Cambiar contraseña
+   - [X] Cambiar contraseña
 
 6. Reportes
    - [ ] Inventario
