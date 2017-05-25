@@ -50,7 +50,7 @@
    - [X] Cambiar contraseña
 
 6. Reportes
-   - [ ] Inventario
-   - [ ] Ventas
-   - [ ] Empleados
-   - [ ] Clientes
+   - [X] Inventario
+   - [X] Ventas
+   - [X] Empleados
+   - [X] Clientes
